@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogos Favoritos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela de Login -->
+    <div id="login-container">
+        <h2>Login</h2>
+        <form id="login-form" onsubmit="handleLogin(event)">
+            <input type="text" id="username" placeholder="Usuário">
+            <input type="password" id="password" placeholder="Senha">
+            <button type="submit">Acessar</button>
+        </form>
+        <p id="login-error" class="error-message"></p>
+    </div>
+
+    <!-- Tela Principal -->
+    <div id="app-container" class="hidden">
+        <h2>Jogos Favoritos</h2>
+        <div id="crud-controls">
+            <input type="text" id="new-item" placeholder="Digite o nome do jogo">
+            <button onclick="addItemEnd()">Adicionar ao Final</button>
+            <button onclick="addItemStart()">Adicionar ao Início</button>
+            <p id="crud-error" class="error-message"></p>
+        </div>
+        <ul id="item-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
